@@ -1,0 +1,60 @@
+======================================================
+ARCHIVO BASE - PROYECTO: sistema-constructores-animales
+======================================================
+Este archivo va en: Animal.java
+======================================================
+
+public class Animal {
+
+    private String nombre;
+    private int edad;
+    private String habitat;
+
+    // 1. Constructor por defecto (sin parámetros)
+    public Animal() {
+        this.nombre = "Sin nombre";
+        this.edad = 0;
+        this.habitat = "Sin definir";
+        System.out.println("Se creó un animal con el constructor POR DEFECTO.");
+    }
+
+    // 2. Constructor con un solo parámetro
+    public Animal(String nombre) {
+        this(nombre, "Habitat no especificado");
+    }
+
+    // 3. Constructor con dos parámetros
+    public Animal(String nombre, String habitat) {
+        this.nombre = nombre;
+        this.edad = 1;
+        this.habitat = habitat;
+        System.out.println("Se creó un animal con el constructor de DOS parámetros.");
+    }
+
+    // 4. Constructor con todos los parámetros (constructor completo)
+    public Animal(String nombre, int edad, String habitat) {
+        this.nombre = nombre;
+        this.edad = edad;
+        this.habitat = habitat;
+        System.out.println("Se creó un animal con el constructor COMPLETO.");
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public int getEdad() {
+        return edad;
+    }
+
+    public String getHabitat() {
+        return habitat;
+    }
+
+    public void mostrarInformacion() {
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+        System.out.println("Hábitat: " + habitat);
+        System.out.println("-----------------------------");
+    }
+}
