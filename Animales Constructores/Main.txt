@@ -1,16 +1,10 @@
-======================================================
-ARCHIVO BASE - PROYECTO: sistema-constructores-animales
-======================================================
-Este archivo va en: Main.java
-======================================================
-
 public class Main {
     public static void main(String[] args) {
 
         Animal a1 = new Animal();
         Animal a2 = new Animal("Simba");
         Animal a3 = new Animal("Nemo", "Acuático");
-        Animal a4 = new Animal("Dumbo", 5, "Terrestre");
+        Animal a4 = new Animal("Dumbo", 5, "Terrestre", 4500.0);
 
         System.out.println();
         System.out.println("=== Información de cada animal ===");
@@ -18,5 +12,8 @@ public class Main {
         a2.mostrarInformacion();
         a3.mostrarInformacion();
         a4.mostrarInformacion();
+
+        System.out.println("Total de animales creados: " + Animal.getContadorAnimales());
     }
 }
+
