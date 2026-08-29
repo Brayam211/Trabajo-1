@@ -1,8 +1,3 @@
-======================================================
-ARCHIVO BASE - PROYECTO: sistema-herencia-animales
-======================================================
-Este archivo va en: Main.java
-======================================================
 
 public class Main {
     public static void main(String[] args) {
@@ -12,23 +7,44 @@ public class Main {
         perro1.setEdad(3);
         perro1.setHabitat("Terrestre");
         perro1.setRaza("Labrador");
+        perro1.setPeso(25.5);
 
         Gato gato1 = new Gato();
         gato1.setNombre("Michi");
         gato1.setEdad(2);
         gato1.setHabitat("Terrestre");
         gato1.setColor("Negro");
+        gato1.setPeso(4.2);
+
+        Ave ave1 = new Ave();
+        ave1.setNombre("Piolin");
+        ave1.setEdad(1);
+        ave1.setHabitat("Aereo");
+        ave1.setEspecie("Canario");
+        ave1.setPeso(0.3);
 
         System.out.println("=== Información del perro ===");
         perro1.mostrarInformacion();
         perro1.ladrar();
+        perro1.jugar();
         perro1.comer();
+        System.out.println("¿Es adulto? " + perro1.esAdulto());
 
         System.out.println();
 
         System.out.println("=== Información del gato ===");
         gato1.mostrarInformacion();
         gato1.maullar();
+        gato1.aranar();
         gato1.comer();
+        System.out.println("¿Es adulto? " + gato1.esAdulto());
+
+        System.out.println();
+
+        System.out.println("=== Información del ave ===");
+        ave1.mostrarInformacion();
+        ave1.volar();
+        ave1.comer();
+        System.out.println("¿Es adulto? " + ave1.esAdulto());
     }
 }
