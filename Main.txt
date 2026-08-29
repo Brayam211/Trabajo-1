@@ -1,0 +1,34 @@
+======================================================
+ARCHIVO BASE - PROYECTO: sistema-herencia-animales
+======================================================
+Este archivo va en: Main.java
+======================================================
+
+public class Main {
+    public static void main(String[] args) {
+
+        Perro perro1 = new Perro();
+        perro1.setNombre("Rex");
+        perro1.setEdad(3);
+        perro1.setHabitat("Terrestre");
+        perro1.setRaza("Labrador");
+
+        Gato gato1 = new Gato();
+        gato1.setNombre("Michi");
+        gato1.setEdad(2);
+        gato1.setHabitat("Terrestre");
+        gato1.setColor("Negro");
+
+        System.out.println("=== Información del perro ===");
+        perro1.mostrarInformacion();
+        perro1.ladrar();
+        perro1.comer();
+
+        System.out.println();
+
+        System.out.println("=== Información del gato ===");
+        gato1.mostrarInformacion();
+        gato1.maullar();
+        gato1.comer();
+    }
+}
