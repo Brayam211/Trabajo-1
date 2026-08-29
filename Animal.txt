@@ -1,37 +1,35 @@
-
-
 public class Animal {
 
     private String nombre;
     private int edad;
     private String habitat;
+    private double peso;
 
-    // 1. Constructor por defecto (sin parámetros)
     public Animal() {
         this.nombre = "Sin nombre";
         this.edad = 0;
         this.habitat = "Sin definir";
+        this.peso = 0.0;
         System.out.println("Se creó un animal con el constructor POR DEFECTO.");
     }
 
-    // 2. Constructor con un solo parámetro
     public Animal(String nombre) {
         this(nombre, "Habitat no especificado");
     }
 
-    // 3. Constructor con dos parámetros
     public Animal(String nombre, String habitat) {
         this.nombre = nombre;
         this.edad = 1;
         this.habitat = habitat;
+        this.peso = 1.0;
         System.out.println("Se creó un animal con el constructor de DOS parámetros.");
     }
 
-    // 4. Constructor con todos los parámetros (constructor completo)
-    public Animal(String nombre, int edad, String habitat) {
+    public Animal(String nombre, int edad, String habitat, double peso) {
         this.nombre = nombre;
         this.edad = edad;
         this.habitat = habitat;
+        this.peso = peso;
         System.out.println("Se creó un animal con el constructor COMPLETO.");
     }
 
@@ -45,6 +43,14 @@ public class Animal {
 
     public String getHabitat() {
         return habitat;
+    }
+
+    public double getPeso() {
+        return peso;
+    }
+
+    public void setPeso(double peso) {
+        this.peso = peso;
     }
 
     public void mostrarInformacion() {
