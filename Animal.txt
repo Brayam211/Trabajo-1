@@ -1,14 +1,10 @@
-======================================================
-ARCHIVO BASE - PROYECTO: sistema-herencia-animales
-======================================================
-Este archivo va en: Animal.java
-======================================================
 
 public class Animal {
 
     private String nombre;
     private int edad;
     private String habitat;
+    private double peso;
 
     public String getNombre() {
         return nombre;
@@ -22,22 +18,41 @@ public class Animal {
         return habitat;
     }
 
+    public double getPeso() {
+        return peso;
+    }
+
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
 
     public void setEdad(int edad) {
-        this.edad = edad;
+        if (edad >= 0) {
+            this.edad = edad;
+        } else {
+            System.out.println("Edad invalida, se asigna 0 por defecto.");
+            this.edad = 0;
+        }
     }
 
     public void setHabitat(String habitat) {
         this.habitat = habitat;
     }
 
+    public void setPeso(double peso) {
+        this.peso = peso;
+    }
+
+    // Método nuevo: retorna true si el animal es adulto
+    public boolean esAdulto() {
+        return edad >= 2;
+    }
+
     public void mostrarInformacion() {
         System.out.println("Nombre: " + nombre);
         System.out.println("Edad: " + edad);
         System.out.println("Hábitat: " + habitat);
+        System.out.println("Peso: " + peso + " kg");
     }
 
     public void comer() {
