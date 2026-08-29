@@ -1,0 +1,28 @@
+======================================================
+ARCHIVO BASE - PROYECTO: sistema-herencia-animales
+======================================================
+Este archivo va en: Perro.java
+======================================================
+
+public class Perro extends Animal {
+
+    private String raza;
+
+    public String getRaza() {
+        return raza;
+    }
+
+    public void setRaza(String raza) {
+        this.raza = raza;
+    }
+
+    public void mostrarInformacion() {
+        super.mostrarInformacion();
+        System.out.println("Raza: " + raza);
+    }
+
+    // Método propio, solo existe en Perro
+    public void ladrar() {
+        System.out.println(getNombre() + " está ladrando: ¡Guau guau!");
+    }
+}
