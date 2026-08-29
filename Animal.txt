@@ -61,6 +61,11 @@ public class Animal {
         this.peso = peso;
     }
 
+    // Método nuevo: retorna true si el animal es adulto
+    public boolean esAdulto() {
+        return edad >= 2;
+    }
+
     public void mostrarInformacion() {
         System.out.println("Nombre: " + nombre);
         System.out.println("Edad: " + edad);
@@ -69,3 +74,4 @@ public class Animal {
         System.out.println("-----------------------------");
     }
 }
+
