@@ -1,9 +1,3 @@
-======================================================
-ARCHIVO BASE - PROYECTO: sistema-herencia-animales
-======================================================
-Este archivo va en: Perro.java
-======================================================
-
 public class Perro extends Animal {
 
     private String raza;
@@ -21,8 +15,12 @@ public class Perro extends Animal {
         System.out.println("Raza: " + raza);
     }
 
-    // Método propio, solo existe en Perro
     public void ladrar() {
         System.out.println(getNombre() + " está ladrando: ¡Guau guau!");
     }
+
+    public void jugar() {
+        System.out.println(getNombre() + " está jugando con una pelota.");
+    }
 }
+
