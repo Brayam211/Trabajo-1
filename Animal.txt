@@ -1,8 +1,4 @@
-======================================================
-ARCHIVO BASE - PROYECTO: sistema-constructores-animales
-======================================================
-Este archivo va en: Animal.java
-======================================================
+
 
 public class Animal {
 
