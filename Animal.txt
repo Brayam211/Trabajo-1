@@ -57,6 +57,7 @@ public class Animal {
         System.out.println("Nombre: " + nombre);
         System.out.println("Edad: " + edad);
         System.out.println("Hábitat: " + habitat);
+        System.out.println("Peso: " + peso + " kg");
         System.out.println("-----------------------------");
     }
 }
