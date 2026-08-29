@@ -4,12 +4,14 @@ public class Animal {
     private int edad;
     private String habitat;
     private double peso;
+    private static int contadorAnimales = 0;
 
     public Animal() {
         this.nombre = "Sin nombre";
         this.edad = 0;
         this.habitat = "Sin definir";
         this.peso = 0.0;
+        contadorAnimales++;
         System.out.println("Se creó un animal con el constructor POR DEFECTO.");
     }
 
@@ -22,6 +24,7 @@ public class Animal {
         this.edad = 1;
         this.habitat = habitat;
         this.peso = 1.0;
+        contadorAnimales++;
         System.out.println("Se creó un animal con el constructor de DOS parámetros.");
     }
 
@@ -30,7 +33,12 @@ public class Animal {
         this.edad = edad;
         this.habitat = habitat;
         this.peso = peso;
+        contadorAnimales++;
         System.out.println("Se creó un animal con el constructor COMPLETO.");
+    }
+
+    public static int getContadorAnimales() {
+        return contadorAnimales;
     }
 
     public String getNombre() {
