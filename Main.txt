@@ -12,6 +12,8 @@ public class Main {
         a2.mostrarInformacion();
         a3.mostrarInformacion();
         a4.mostrarInformacion();
+
+        System.out.println("Total de animales creados: " + Animal.getContadorAnimales());
     }
 }
 
